@@ -1,0 +1,12 @@
+# SleepEssentials Configuration
+
+# Join/Leave Messages
+join-messages:
+  enabled: true
+  format: '&e{player} joined the game'
+
+leave-messages:
+  enabled: true
+  format: '&e{player} left the game'
+
+# This file will store homes, warps, and spawn locations automatically
